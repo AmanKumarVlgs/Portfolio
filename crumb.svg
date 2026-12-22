@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 185">
+<path fill="#ffad31" d="M0 0h360v185H0z"/>
+<g transform="rotate(-9 172 94)">
+<text x="13" y="106" font-family="Georgia" font-weight="900" font-size="53" letter-spacing="-4" fill="#491906" stroke="#491906" stroke-width="2">Crumb</text>
+<path d="M36 119Q109 107 144 120Q84 115 36 119" stroke="#491906" stroke-width="5"/>
+</g>
+<g transform="translate(177 18) rotate(10 83 80)" stroke="#351911" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M33 115l-6 51M123 115l12 51" stroke-width="14"/>
+<rect x="9" y="86" width="151" height="52" rx="26" fill="#ffdb88"/>
+<rect x="2" y="78" width="164" height="37" rx="19" fill="#a53a15"/>
+<path fill="#ffdc3d" d="M7 85l42 24 30-18 57 11 22-18"/>
+<path fill="#7bcb40" d="M11 61Q-10 81 9 90T41 88Q56 75 74 90T105 87Q122 74 138 88T161 64Z"/>
+<path fill="#ffda87" d="M6 73Q4 4 84 4T162 73Z"/>
+<path d="M58 32v11m40-11v11M65 51q14 18 27 0M29 43l4-5m96-1 4 5M74 16l5 1" fill="none"/>
+<path d="M-4 22l-12-12m8 26-16-2m171-19 10-14m2 24 13-6" fill="none"/></g></svg>
